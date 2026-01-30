@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Inês Puga
 
-I’m from **Portugal** and work as a **Software Engineer**.  
+I’m from **Portugal** & work as a **Software Developer**.  
 💻 Passionate about **learning new things** and **collaborating with others** to build meaningful projects.  
 
 ⚽ Outside of programming, you’ll often find me:  
